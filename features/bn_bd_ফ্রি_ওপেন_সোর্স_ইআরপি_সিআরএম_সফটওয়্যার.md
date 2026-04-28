@@ -1,8 +1,8 @@
 # IDURAR ওপেন-সোর্স ইআরপি এবং সিআরএম সফটওয়্যার
 
 গিটহাব: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-ডেমো: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-ওয়েবসাইট: [https://www.idurarapp.com](https://www.idurarapp.com)
+ডেমো: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+ওয়েবসাইট: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## সফটওয়্যার স্ট্যাক
 

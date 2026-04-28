@@ -1,8 +1,8 @@
 # IDURAR 오픈 소스 ERP & CRM 소프트웨어
 
 GitHub : [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-데모 : [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-웹사이트 : [https://www.idurarapp.com](https://www.idurarapp.com)
+데모 : [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+웹사이트 : [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## 소프트웨어 스택
 

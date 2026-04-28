@@ -2,7 +2,7 @@
 
 
 <div align="center">
-    <a href="https://www.idurarapp.com/">
+    <a href="https://office.aiappsy.com/">
   <img src="https://avatars.githubusercontent.com/u/50052356?s=200&v=4" width="128px" />
     </a>
     <h1>ERP/CRM de Código Abierto y "Fair-Code" | Node.js React.js</h1>
@@ -10,7 +10,7 @@
         <p>IDURAR ERP CRM | Fácil de usar | 44 Idiomas</p>
     </p>
     
-  [www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
+  [office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
 
 ## 🇦🇱 🇩🇿 🇧🇩 🇧🇬 🇨🇳 🇭🇷 🇨🇿 🇩🇰 🇳🇱 🇺🇸 🇪🇪 🇫🇷 🇩🇪 🇬🇷 🇮🇳 🇭🇺 🇮🇩 🇮🇹 🇯🇵 🇰🇷 🇱🇻 🇱🇹 🇲🇰 🇲🇾 🇳🇴 🇵🇱 🇧🇷 🇵🇹 🇮🇷 🇷🇴 🇷🇺 🇸🇰 🇸🇮 🇪🇸 🇸🇪 🇹🇭 🇹🇷 🇺🇦 🇵🇰 🇻🇳 🇷🇸 🇪🇦 🇵🇭 🇫🇮
 
@@ -18,7 +18,7 @@ IDURAR es un ERP/CRM de Código Abierto y "Fair-Code" (Facturación/Inventario/C
 
 </div>
 
-**Demo en Vivo** : [https://www.idurarapp.com/demo-erp-crm/](https://www.idurarapp.com/demo-erp-crm/)
+**Demo en Vivo** : [https://office.aiappsy.com/demo-erp-crm/](https://office.aiappsy.com/demo-erp-crm/)
 
 **Credenciales** :
 ```
@@ -84,7 +84,7 @@ El seminario web será este miércoles a la 1 pm GMT.
 
 IDURAR es un ERP/CRM de Código Abierto y "Fair-Code" (Facturación/Inventario/Contabilidad/RRHH) basado en Advanced Mern Stack (Node.js/Express.js/MongoDb/React.js) con Ant Design (AntD) y Redux
 
-**Demo en Vivo** : [https://www.idurarapp.com/demo-erp-crm/](https://www.idurarapp.com/demo-erp-crm/)
+**Demo en Vivo** : [https://office.aiappsy.com/demo-erp-crm/](https://office.aiappsy.com/demo-erp-crm/)
 
 ## Comenzando
 

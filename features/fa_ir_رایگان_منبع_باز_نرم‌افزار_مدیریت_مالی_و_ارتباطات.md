@@ -1,8 +1,8 @@
 # نرم‌افزار متن‌باز IDURAR ERP & CRM
 
 گیت‌هاب: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-نمایش آنلاین: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-وبسایت: [https://www.idurarapp.com](https://www.idurarapp.com)
+نمایش آنلاین: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+وبسایت: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## مجموعه نرم‌افزاری
 

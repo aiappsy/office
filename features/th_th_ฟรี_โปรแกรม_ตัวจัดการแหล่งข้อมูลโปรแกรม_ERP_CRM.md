@@ -1,8 +1,8 @@
 # ซอฟต์แวร์ ERP & CRM โอเพ่นซอร์ส IDURAR
 
 GitHub: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-Demo: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-เว็บไซต์: [https://www.idurarapp.com](https://www.idurarapp.com)
+Demo: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+เว็บไซต์: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## สแต็กซอฟต์แวร์
 

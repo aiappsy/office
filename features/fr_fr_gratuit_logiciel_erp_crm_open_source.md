@@ -1,8 +1,8 @@
 # IDURAR Logiciel ERP & CRM Open-Source
 
 GitHub : [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-Démo : [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-Site Web : [https://www.idurarapp.com](https://www.idurarapp.com)
+Démo : [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+Site Web : [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## Stack logiciel
 

@@ -1,8 +1,8 @@
 # IDURAR Åben-Source ERP & CRM-Software
 
 GitHub: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-Demo: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-Hjemmeside: [https://www.idurarapp.com](https://www.idurarapp.com)
+Demo: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+Hjemmeside: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## Software Stack
 

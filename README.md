@@ -1,101 +1,71 @@
 <div align="center">
-    <a href="https://www.idurarapp.com/">
-  <img src="https://avatars.githubusercontent.com/u/50052356?s=200&v=4" width="128px" />
-    </a>
-    <h1>Open Source ERP / CRM Accounting Invoice Quote</h1>
-    <p align="center">
-        <p>IDURAR ERP CRM | Simple To Use</p>
-    </p>
-    
+  <img src="https://raw.githubusercontent.com/aiappsy/office/main/frontend/src/style/images/aiappsy-erp-crm-erp.svg" width="160px" />
+  <h1>Aiappsy Office</h1>
+  <p><strong>Advanced Open Source ERP / CRM / Accounting System</strong></p>
+  <p>Simple to Use | Powerful to Scale | Premium Design</p>
 
-```
- Give a Star ⭐️ & Fork to this project ... Happy coding! 🤩`
-```
-
-IDURAR is Open Source ERP / CRM (Invoice / Quote / Accounting ) Based on Advanced Mern Stack (Node.js / Express.js / MongoDb / React.js ) with Ant Design (AntD) and Redux
-
+  <p>
+    <a href="https://github.com/aiappsy/office/stargazers"><img src="https://img.shields.io/github/stars/aiappsy/office?style=for-the-badge&color=gold" alt="stars" /></a>
+    <a href="https://github.com/aiappsy/office/network/members"><img src="https://img.shields.io/github/forks/aiappsy/office?style=for-the-badge&color=blue" alt="forks" /></a>
+    <a href="https://github.com/aiappsy/office/blob/main/LICENSE"><img src="https://img.shields.io/github/license/aiappsy/office?style=for-the-badge&color=green" alt="license" /></a>
+  </p>
 </div>
 
-**🚀 Self-hosted Entreprise Version** : [https://cloud.idurarapp.com](https://cloud.idurarapp.com)
+---
 
+**Aiappsy Office** is a modern, high-fidelity ERP / CRM system built on the **MERN Stack** (Node.js, Express, MongoDB, React). It features a sleek, premium interface powered by **Ant Design (AntD)** and **Redux**, designed to provide businesses with a seamless experience for managing invoices, quotes, payments, and customers.
 
+## ✨ Key Features
 
-## Features :
+- 📑 **Invoice Management**: Professional invoice generation and tracking.
+- 💰 **Payment Tracking**: Record and manage customer payments with ease.
+- 📝 **Quote & Estimates**: Create and send professional quotes in seconds.
+- 👥 **Customer CRM**: Maintain a centralized database of your clients and leads.
+- 📊 **Financial Summary**: Get real-time insights into your business performance.
+- 🎨 **Premium UI/UX**: Clean, responsive, and "WOW" aesthetics using Ant Design.
+- ☁️ **Cloud Ready**: Pre-configured for seamless deployment to **Google Cloud Run**.
 
-Invoice Management
+## 🚀 Deployment
 
-Payment Management
+Aiappsy Office is optimized for the modern cloud. You can deploy it instantly to **Google Cloud Run** using our included deployment script:
 
-Quote Management
+```bash
+chmod +x cloud-run-deploy.sh
+./cloud-run-deploy.sh
+```
 
-Customer Management
+## 🛠️ Tech Stack
 
-Ant Design Framework(AntD) 🐜
+- **Frontend**: React.js, Redux, Ant Design (AntD), Vite
+- **Backend**: Node.js, Express.js
+- **Database**: MongoDB (Mongoose)
+- **PDF Engine**: html-pdf (Pre-configured for Cloud Run)
+- **Styling**: Vanilla CSS with modern aesthetics
 
-Based on Mern Stack (Node.js / Express.js / MongoDb / React.js ) 👨‍💻
+## 🏁 Getting Started
 
-### May i can use IDURAR for Commercial use :
+1. **Clone the repository**:
+   ```bash
+   git clone https://github.com/aiappsy/office.git
+   cd office
+   ```
+2. **Follow the detailed setup guide**:
+   Read the [Installation Instructions](INSTALLATION-INSTRUCTIONS.md) to set up your MongoDB cluster and environment variables.
 
-- Yes You can use IDURAR for free for personal or Commercial use.
+## 🤝 Contributing
 
-## Our Sponsors
+We welcome contributions! Please see our [Contributing Guidelines](CONTRIBUTING.md) for more details on how to get started.
 
-  <a href="https://m.do.co/c/4ead8370b905?ref=idurarapp.com">
-    <img src="https://opensource.nyc3.cdn.digitaloceanspaces.com/attribution/assets/PoweredByDO/DO_Powered_by_Badge_blue.svg" width="201px">
-  </a>
+## 📄 License
 
-#
+Aiappsy Office is released under the **Fair-Code License**. You are free to use it for personal and commercial use.
 
-<img width="1403" alt="Open Source ERP CRM" src="https://github.com/idurar/idurar-erp-crm/assets/136928179/a6712286-7ca6-4822-8902-fb7523533ee8">
+---
 
-## Free Open Source ERP / CRM App
-
-IDURAR is Open "Fair-Code" Source ERP / CRM (Invoice / Inventory / Accounting / HR) Based on Mern Stack (Node.js / Express.js / MongoDb / React.js ) with Ant Design (AntD) and Redux
-
-
-## Getting started
-
-1.[Clone the repository](INSTALLATION-INSTRUCTIONS.md#step-1-clone-the-repository)
-
-2.[Create Your MongoDB Account and Database Cluster](INSTALLATION-INSTRUCTIONS.md#Step-2-Create-Your-MongoDB-Account-and-Database-Cluster)
-
-3.[Edit the Environment File](INSTALLATION-INSTRUCTIONS.md#Step-3-Edit-the-Environment-File)
-
-4.[Update MongoDB URI](INSTALLATION-INSTRUCTIONS.md#Step-4-Update-MongoDB-URI)
-
-5.[Install Backend Dependencies](INSTALLATION-INSTRUCTIONS.md#Step-5-Install-Backend-Dependencies)
-
-6.[Run Setup Script](INSTALLATION-INSTRUCTIONS.md#Step-6-Run-Setup-Script)
-
-7.[Run the Backend Server](INSTALLATION-INSTRUCTIONS.md#Step-7-Run-the-Backend-Server)
-
-8.[Install Frontend Dependencies](INSTALLATION-INSTRUCTIONS.md#Step-8-Install-Frontend-Dependencies)
-
-9.[Run the Frontend Server](INSTALLATION-INSTRUCTIONS.md#Step-9-Run-the-Frontend-Server)
-
-## Contributing
-
-1.[How to contribute](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#how-to-contribute)
-
-2.[Reporting issues](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#reporting-issues)
-
-3.[Working on issues ](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#working-on-issues)
-
-4.[Submitting pull requests](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#submitting-pull-requests)
-
-5.[Commit Guidelines](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#commit-guidelines)
-
-6.[Coding Guidelines](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#coding-guidelines)
-
-7.[Questions](https://github.com/idurar/idurar-erp-crm/blob/master/CONTRIBUTING.md#questions)
-
-
-## Show your support
-
-Dont forget to give a ⭐️ to this project ... Happy coding!
-
-**🚀 Self-hosted Entreprise Version** : [https://cloud.idurarapp.com](https://cloud.idurarapp.com)
-
-## License
-
-IDURAR is Free Open Source Released under the GNU Affero General Public License v3.0.
+<div align="center">
+  <p>Built with ❤️ by the Aiappsy Team</p>
+  <p>
+    <a href="mailto:hello@aiappsy-erpapp.com">Contact Support</a> • 
+    <a href="https://github.com/aiappsy/office/issues">Report a Bug</a>
+  </p>
+</div>

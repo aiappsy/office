@@ -1,8 +1,8 @@
 # IDURAR Atviro kodo ERP ir CRM programinė įranga
 
 GitHub: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-Demo: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-Tinklapis: [https://www.idurarapp.com](https://www.idurarapp.com)
+Demo: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+Tinklapis: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## Programinės įrangos rinkinys
 

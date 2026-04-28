@@ -1,7 +1,7 @@
 const fs = require('fs');
 const path = require('path');
 
-const searchRegex = /IDURAR/gi; // case insensitive search
+const searchRegex = /Aiappsy Office/gi; // case insensitive search
 const exactReplace = "Aiappsy-ERP";
 
 const ignoreDirs = ['node_modules', '.git', 'dist', 'build', '.DS_Store'];
@@ -20,9 +20,9 @@ function walkAndReplace(dir) {
             
             let content = fs.readFileSync(filePath, 'utf8');
             if (content.match(searchRegex)) {
-                // simple replacement: Idurar -> Aiappsy-ERP, IDURAR -> Aiappsy-ERP, idurar -> aiappsy-erp
-                let newContent = content.replace(/IDURAR/g, "Aiappsy-ERP")
-                                        .replace(/Idurar/g, "Aiappsy-ERP")
+                // simple replacement: Aiappsy Office -> Aiappsy-ERP, Aiappsy Office -> Aiappsy-ERP, idurar -> aiappsy-erp
+                let newContent = content.replace(/Aiappsy Office/g, "Aiappsy-ERP")
+                                        .replace(/Aiappsy Office/g, "Aiappsy-ERP")
                                         .replace(/idurar/g, "aiappsy-erp");
                 fs.writeFileSync(filePath, newContent, 'utf8');
                 console.log(`Rebranded ${filePath}`);

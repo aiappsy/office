@@ -1,8 +1,8 @@
 # IDURAR Λογισμικό ERP & CRM ανοιχτού κώδικα
 
 GitHub: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-Επίδειξη: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-Ιστοσελίδα: [https://www.idurarapp.com](https://www.idurarapp.com)
+Επίδειξη: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+Ιστοσελίδα: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## Στοίβα Λογισμικού
 

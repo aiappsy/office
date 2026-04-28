@@ -1,8 +1,8 @@
 # IDURAR Софтуер за управление на отворен код ERP & CRM
 
 GitHub: [https://github.com/idurar/idurar-erp-crm](https://github.com/idurar/idurar-erp-crm)
-Демо: [https://www.idurarapp.com/open-source-erp-crm/](https://www.idurarapp.com/open-source-erp-crm/)
-Уебсайт: [https://www.idurarapp.com](https://www.idurarapp.com)
+Демо: [https://office.aiappsy.com/open-source-erp-crm/](https://office.aiappsy.com/open-source-erp-crm/)
+Уебсайт: [https://office.aiappsy.com](https://office.aiappsy.com)
 
 ## Стек от софтуерни технологии
 
