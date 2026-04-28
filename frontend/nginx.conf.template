@@ -1,5 +1,5 @@
 server {
-    listen 80;
+    listen ${PORT};
     
     location / {
         root /usr/share/nginx/html;
@@ -8,19 +8,19 @@ server {
     }
 
     location /api/ {
-        proxy_pass http://backend:8888/api/;
+        proxy_pass ${BACKEND_URL}/api/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
     }
 
     location /download/ {
-        proxy_pass http://backend:8888/download/;
+        proxy_pass ${BACKEND_URL}/download/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
     }
 
     location /public/ {
-        proxy_pass http://backend:8888/public/;
+        proxy_pass ${BACKEND_URL}/public/;
         proxy_set_header Host $host;
         proxy_set_header X-Real-IP $remote_addr;
     }

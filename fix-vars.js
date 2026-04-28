@@ -2,7 +2,7 @@ const fs = require('fs');
 const glob = require('glob');
 const path = require('path');
 
-const files = glob.sync('backend/src/**/*.js');
+const files = glob.sync('{backend/src,frontend/src}/**/*.{js,jsx,ts,tsx}', { nodir: true });
 
 for (const file of files) {
   const content = fs.readFileSync(file, 'utf8');
@@ -22,6 +22,9 @@ for (const file of files) {
   newContent = newContent.replaceAll('aiappsy-erp_app_email,', 'aiappsy_erp_app_email,');
   newContent = newContent.replaceAll('checkAndCorrectURL(aiappsy-erp_base_url)', 'checkAndCorrectURL(aiappsy_erp_base_url)');
   newContent = newContent.replaceAll('from: aiappsy-erp_app_email', 'from: aiappsy_erp_app_email');
+  
+  // Replace object property access with hyphenated keys: obj.aiappsy-erp_... -> obj['aiappsy-erp_...']
+  newContent = newContent.replace(/(\w+)\.aiappsy-erp_(\w+)/g, "$1['aiappsy-erp_$2']");
   
   if (newContent !== content) {
     fs.writeFileSync(file, newContent);
